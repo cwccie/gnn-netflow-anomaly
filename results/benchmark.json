@@ -1,0 +1,133 @@
+{
+  "dataset_summary": {
+    "benign": 2000,
+    "ddos": 125,
+    "port_scan": 125,
+    "botnet": 125,
+    "infiltration": 125
+  },
+  "graph_summary": {
+    "num_nodes": 58,
+    "num_edges": 2500,
+    "node_feat_dim": 8,
+    "edge_feat_dim": 6,
+    "malicious_edges": 500,
+    "malicious_nodes": 26
+  },
+  "best_model_node": "GAT",
+  "best_model_edge": "TGN",
+  "models": [
+    {
+      "model_name": "GCN",
+      "inference_time_ms": 27.85,
+      "num_parameters": 784,
+      "graph_anomaly_score": 0.2548,
+      "node_detection": {
+        "true_positives": 26,
+        "false_positives": 32,
+        "true_negatives": 0,
+        "false_negatives": 0,
+        "precision": 0.4483,
+        "recall": 1.0,
+        "f1_score": 0.619,
+        "accuracy": 0.4483,
+        "auc_roc": 0.4892
+      },
+      "edge_detection": {
+        "true_positives": 0,
+        "false_positives": 0,
+        "true_negatives": 2000,
+        "false_negatives": 500,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "accuracy": 0.8,
+        "auc_roc": 0.1735
+      }
+    },
+    {
+      "model_name": "GAT",
+      "inference_time_ms": 29.35,
+      "num_parameters": 784,
+      "graph_anomaly_score": 0.1854,
+      "node_detection": {
+        "true_positives": 8,
+        "false_positives": 0,
+        "true_negatives": 32,
+        "false_negatives": 18,
+        "precision": 1.0,
+        "recall": 0.3077,
+        "f1_score": 0.4706,
+        "accuracy": 0.6897,
+        "auc_roc": 0.845
+      },
+      "edge_detection": {
+        "true_positives": 0,
+        "false_positives": 0,
+        "true_negatives": 2000,
+        "false_negatives": 500,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "accuracy": 0.8,
+        "auc_roc": 0.4445
+      }
+    },
+    {
+      "model_name": "GraphSAGE",
+      "inference_time_ms": 26.31,
+      "num_parameters": 1552,
+      "graph_anomaly_score": 0.1305,
+      "node_detection": {
+        "true_positives": 2,
+        "false_positives": 1,
+        "true_negatives": 31,
+        "false_negatives": 24,
+        "precision": 0.6667,
+        "recall": 0.0769,
+        "f1_score": 0.1379,
+        "accuracy": 0.569,
+        "auc_roc": 0.6695
+      },
+      "edge_detection": {
+        "true_positives": 0,
+        "false_positives": 0,
+        "true_negatives": 2000,
+        "false_negatives": 500,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "accuracy": 0.8,
+        "auc_roc": 0.3525
+      }
+    },
+    {
+      "model_name": "TGN",
+      "inference_time_ms": 31.99,
+      "num_parameters": 2848,
+      "graph_anomaly_score": 0.5157,
+      "node_detection": {
+        "true_positives": 2,
+        "false_positives": 0,
+        "true_negatives": 0,
+        "false_negatives": 1,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1_score": 0.8,
+        "accuracy": 0.6667,
+        "auc_roc": 0.5
+      },
+      "edge_detection": {
+        "true_positives": 1,
+        "false_positives": 0,
+        "true_negatives": 0,
+        "false_negatives": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1_score": 0.6667,
+        "accuracy": 0.5,
+        "auc_roc": 0.5
+      }
+    }
+  ]
+}
